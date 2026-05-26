@@ -118,9 +118,9 @@ const VIEWS = [
     w: 678, h: 1064,
     hotspots: [
       { id: "drag_brace",        x: 14, y: 12 },
-      { id: "lock_strut",        x: 41, y: 34 },
+      { id: "lock_strut",        x: 41, y: 40 },
       { id: "downlock_actuator", x: 56, y: 33 },
-      { id: "lock_springs",      x: 39, y: 47 },
+      { id: "lock_springs",      x: 51, y: 37 },
       { id: "oleo_switch",       x: 47, y: 65 },
       { id: "torque_arms",       x: 53, y: 72 },
     ],
